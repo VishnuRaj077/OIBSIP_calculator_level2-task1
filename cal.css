@@ -1,0 +1,77 @@
+body {
+  background: #0a0a0a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+.iphone-calculator {
+  background: #222;
+  padding: 28px 14px 24px;
+  border-radius: 38px;
+  box-shadow: 0 4px 32px #0008;
+  width: 334px;
+}
+.display {
+  background: #181818;
+  color: #fff;
+  border-radius: 18px;
+  min-height: 70px;
+  text-align: right;
+  font-size: 2.5rem;
+  padding: 18px 16px 8px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 24px #000b inset;
+  letter-spacing: 1px;
+  overflow-x: auto;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+.btn {
+  border: none;
+  border-radius: 50%;
+  font-size: 1.7rem;
+  font-weight: 500;
+  width: 68px;
+  height: 68px;
+  margin: 0 auto;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 2px 4px #0005;
+  transition: background 0.13s, color 0.13s, transform 0.13s;
+  user-select: none;
+}
+.btn.number {
+  background: #333;
+  color: #fff;
+}
+.btn.func {
+  background: #a5a5a5;
+  color: #222;
+}
+.btn.operator {
+  background: #fe9500;
+  color: #fff;
+  font-size: 2.1rem;
+}
+.btn.equals {
+  background: #fff;
+  color: #fe9500;
+}
+.btn:active {
+  filter: brightness(0.8);
+  transform: scale(0.97);
+}
+/* Zero button double width */
+.zero {
+  grid-column: span 2;
+  border-radius: 38px;
+  width: 148px;
+  justify-self: left;
+  text-align: left;
+  padding-left: 34px;
+}
